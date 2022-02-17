@@ -5,3 +5,19 @@ The company's long-term goal is to provide a front-end interface for its users t
 
 C. External opportunities that exist
 There are many opportunities that exist for this kind of company. There is an incentive on the third-party business' end to directly advertise when an item is coming in, and give that more exposure. The application could interface with just about any retail or even industrial business to give that visibility to customers. It could also be demonstrated at conferences to show to potential business users how it benefits them, by showing the process of finding a scarce item (graphics card, printer, etc.) at the geographically closest store. When a surplus of a specific item exists, giveaways or promotional deals could be conducted in cooperation with the business. Because every "customer" business will have specific needs and be set up differently from one another, specific trade meetings could be held between companies to better integrate and make uniform what they want tracked and how.
+
+D. Teams
+
+David Baker
+<bio>
+
+Jarren Jose
+<bio>
+
+Jonathan Lunn
+<bio>
+
+E. Strategy
+There isn't currently in the real world a company filling this niche; this kind of tracking is done in-house by the companies stocking and selling this product. The closest thing to a competitor might be UPS or another shipping company as that's a third party who does give some indication of when they receive their product. What would differentiate us from companies like UPS is that the integration with the customer company would be greater. That does pose an issue in that the closer this company is to the customer company, the more security / ethics concerns there are.
+
+F. Slogan
