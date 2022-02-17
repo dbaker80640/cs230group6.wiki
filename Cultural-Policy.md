@@ -1,1 +1,5 @@
-(minimum 150 words)
+A. Core Values
+
+B. Motivation
+
+C. Summary
