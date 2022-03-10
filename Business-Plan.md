@@ -1,4 +1,5 @@
 A. Company Name
+Acme Tracking Ltd. Unlimited
 
 B. Long-Term Vision Statement
 The company's long-term goal is to provide a front-end interface for its users to input an EAN or UPC number for any product, and supply information on what store will have that item and when. The idea comes from a desire on the customer's end to know exactly where and when they can go to a brick-and-mortar store to find an item they want to purchase. This is especially relevant now as many online shops run out of supplies. It would also increase satisfaction on the business' end as they have to contend with less people showing up expecting an out-of-stock item to be in-stock. Two key questions that will guide the company's choices will be, is this a good arrangement for the business? This is important as the application is predicated on each business' cooperation in sharing when it expects items to arrive. If, for example, the app is not transparent that very few of an item is showing up, and many customers show up seeking that item, things could get out of hand. The other question would be what kind of concerns does this generate security-wise for the country's supply chain? Does it offer too transparent a view or too much information to people who do not have good intentions? 
@@ -21,3 +22,4 @@ E. Strategy
 There isn't currently in the real world a company filling this niche; this kind of tracking is done in-house by the companies stocking and selling this product. The closest thing to a competitor might be UPS or another shipping company as that's a third party who does give some indication of when they receive their product. What would differentiate us from companies like UPS is that the integration with the customer company would be greater. That does pose an issue in that the closer this company is to the customer company, the more security / ethics concerns there are.
 
 F. Slogan
+Never "check in the back" again!
