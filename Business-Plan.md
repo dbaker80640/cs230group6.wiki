@@ -21,5 +21,14 @@ Jonathan Lunn
 E. Strategy
 There isn't currently in the real world a company filling this niche; this kind of tracking is done in-house by the companies stocking and selling this product. The closest thing to a competitor might be UPS or another shipping company as that's a third party who does give some indication of when they receive their product. What would differentiate us from companies like UPS is that the integration with the customer company would be greater. That does pose an issue in that the closer this company is to the customer company, the more security / ethics concerns there are.
 
+OKRs:
+* Capture more data from customer business
+  -  Build API with UPS / FedEx
+  -  Leverage API to see at least 25% of in/out movements of stock
+
+* Leverage existing captured data to produce estimations
+  -  Predict arrival date of new stock movements based on old data with 80% accuracy
+  -  Circle back every 2 weeks to review and adjust until accuracy is >90%
+
 F. Slogan
 Never "check in the back" again!
