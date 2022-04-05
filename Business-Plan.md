@@ -23,7 +23,7 @@ There isn't currently in the real world a company filling this niche; this kind 
 
 OKRs:
 * Capture more data from customer business
-  -  Build API with UPS / FedEx
+  -  Build API with UPS / FedEx / DHL / Amazon / USPS
   -  Leverage API to see at least 25% of in/out movements of stock
 
 * Leverage existing captured data to produce estimations
