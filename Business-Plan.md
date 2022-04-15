@@ -9,14 +9,12 @@ There are many opportunities that exist for this kind of company. There is an in
 
 D. Teams
 
-David Baker
-<bio>
+David Baker is an ethics board member at Acme Tracking Ltd. Unlimited. He attends California State University East Bay working toward a bachelors degree in Computer Science. His background is in PCN / Operational Technology in the Oil & Gas sector where he currently serves a San Francisco Bay Area refinery. As a member of the ethics board, he is using that background to assist the company in outlining and defining key roles and responsibilities related to ethics.
 
 Jarren Jose is an Ethics Board Member on Acme Tracking Ltd. Unlimited. He graduated from California State University East Bay, receiving a bachelors in Computer Science. Jose also served as a core member in East Bay’s computer ethics club, helping lead and teach computer ethics ideas to other students and companies. Because of this previous experience, he excels in training others, communication, planning, and teamwork. Jose provides the Ethics Board with honesty and reliability. 
 
 
-Jonathan Lunn
-<bio>
+Jonathan Lunn 
 
 E. Strategy
 There isn't currently in the real world a company filling this niche; this kind of tracking is done in-house by the companies stocking and selling this product. The closest thing to a competitor might be UPS or another shipping company as that's a third party who does give some indication of when they receive their product. What would differentiate us from companies like UPS is that the integration with the customer company would be greater. That does pose an issue in that the closer this company is to the customer company, the more security / ethics concerns there are.
