@@ -1,4 +1,4 @@
-Core Items
+### Core Items
 
 * Secure sensitive data, and minimize where sensitive data is retained. Especially with logistics related work, most data should be coming from third parties via APIs or other means, and the need to retain being minimized as much as possible. Where unavoidable, encrypted.
 
@@ -10,7 +10,7 @@ Core Items
 
 * Promote feedback and accountability both externally and internally through channels that are easy to discover and navigate.
 
-Board
+### Board of Directors
 * Carol Tomé, current CEO of UPS
     We selected Carol Tomé due to her educational background (bachelor’s degree in communication from the University of Wyoming and a master’s degree in finance from the University of Denver), which is highly relevant to our company, given our work will involve a lot of communication between third parties and deals closely with finance.
 
