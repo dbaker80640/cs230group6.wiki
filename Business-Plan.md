@@ -1,4 +1,4 @@
-A. Company Name
+A. Company Name: 
 Acme Tracking Ltd. Unlimited
 
 B. Long-Term Vision Statement
