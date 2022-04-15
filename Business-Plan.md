@@ -12,8 +12,8 @@ D. Teams
 David Baker
 <bio>
 
-Jarren Jose
-<bio>
+Jarren Jose is an Ethics Board Member on Acme Tracking Ltd. Unlimited. He graduated from California State University East Bay, receiving a bachelors in Computer Science. Jose also served as a core member in East Bay’s computer ethics club, helping lead and teach computer ethics ideas to other students and companies. Because of this previous experience, he excels in training others, communication, planning, and teamwork. Jose provides the Ethics Board with honesty and reliability. 
+
 
 Jonathan Lunn
 <bio>
