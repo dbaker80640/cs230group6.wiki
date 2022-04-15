@@ -11,6 +11,8 @@ Core Items
 * Promote feedback and accountability both externally and internally through channels that are easy to discover and navigate.
 
 Board
- - Carol Tomé, current CEO of UPS
+* Carol Tomé, current CEO of UPS
+    We selected Carol Tomé due to her educational background (bachelor’s degree in communication from the University of Wyoming and a master’s degree in finance from the University of Denver), which is highly relevant to our company, given our work will involve a lot of communication between third parties and deals closely with finance.
+
  - Dave Clark, former logistics head at Amazon
  - Tom Bianculli, CTO at Zebra Technologies 
