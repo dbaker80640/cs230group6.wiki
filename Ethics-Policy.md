@@ -2,13 +2,13 @@
 
 * Secure sensitive data, and minimize where sensitive data is retained. Especially with logistics related work, most data should be coming from third parties via APIs or other means, and the need to retain being minimized as much as possible. Where unavoidable, encrypted.
 
-* Customer-oriented development. Any change performed in the company will have an internally visible statement of benefit to either the customer or company itself, to be vetted by management
+* Customer-oriented development. Any change performed in the company will have an internally visible statement of benefit to either the customer or company itself, to be vetted by management. If approved, it will be entered in a system of record.
 
 * Tightening collaboration between different parts of the logistics chain where possible. In cases where collaboration directly with our company is not possible, but there still lie opportunities to have one client connect with another for mutual benefit, that should be pursued and facilitated.
 
-* Promote visibility of ecological impact / net benefit. In cases where fuel expenditure (i.e. pairing delivery carriers with a second client) can be decreased, those options should be made apparent and able to be chosen by the customer.
+* Promote visibility of ecological impact / net benefit. In cases where fuel expenditure (i.e. pairing delivery carriers with a second client) can be decreased, those options should be made apparent and able to be chosen by the customer. These reports should also be disseminated to the general public at regular intervals.
 
-* Promote feedback and accountability both externally and internally through channels that are easy to discover and navigate.
+* Promote feedback and accountability both externally and internally through channels that are easy to discover and navigate. This could be done in-person, through Workday (which offers feedback anonymously if preferred), or another system.
 
 ### Board of Directors
 * Carol Tomé, current CEO of UPS
