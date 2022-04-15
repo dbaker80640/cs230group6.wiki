@@ -14,7 +14,8 @@ David Baker is an ethics board member at Acme Tracking Ltd. Unlimited. He attend
 Jarren Jose is an Ethics Board Member on Acme Tracking Ltd. Unlimited. He graduated from California State University East Bay, receiving a bachelors in Computer Science. Jose also served as a core member in East Bay’s computer ethics club, helping lead and teach computer ethics ideas to other students and companies. Because of this previous experience, he excels in training others, communication, planning, and teamwork. Jose provides the Ethics Board with honesty and reliability. 
 
 
-Jonathan Lunn 
+Jonathan Lunn is a back-end manager for a retail company. He is a current Junior at Cal State East Bay majoring in Computer Science. He is one of the ethics board members for Acme Tracking Ltd. His current work allows him to have current applicable knowledge regarding the interconnected systems that manufacturers, shippers and retailers use to share data with one another. He strives to keep the team focused and honest on the overall goals of the company.
+
 
 E. Strategy
 There isn't currently in the real world a company filling this niche; this kind of tracking is done in-house by the companies stocking and selling this product. The closest thing to a competitor might be UPS or another shipping company as that's a third party who does give some indication of when they receive their product. What would differentiate us from companies like UPS is that the integration with the customer company would be greater. That does pose an issue in that the closer this company is to the customer company, the more security / ethics concerns there are.
