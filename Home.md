@@ -1,4 +1,3 @@
-Welcome to the cs230group6 wiki!
-
+Welcome to the Acme Tracking Ltd. Unlimited Wiki.
 
 
