@@ -12,7 +12,10 @@
 
 ### Board of Directors
 * Carol Tomé, current CEO of UPS
-    We selected Carol Tomé due to her educational background (bachelor’s degree in communication from the University of Wyoming and a master’s degree in finance from the University of Denver), which is highly relevant to our company, given our work will involve a lot of communication between third parties and deals closely with finance.
+    We selected Carol Tomé due to her educational background (bachelor’s degree in communication from the University of Wyoming and a master’s degree in finance from the University of Denver), which is highly relevant to our company, given our work will involve a lot of communication between third parties and deals closely with finance. Her role at UPS is also a major asset, as that knowledge of logistics will carry over and she is familiar with how to organize that at a high level. Due to that high level knowledge and educational background, we believe Carol is a great addition.
 
- - Dave Clark, former logistics head at Amazon
- - Tom Bianculli, CTO at Zebra Technologies 
+* Dave Clark, former logistics head at Amazon
+     We selected Dave Clark as well due to his current employment at Amazon, which includes having worked at Amazon since 1999, after he graduated from business school. Clark spent nearly his entire career in Amazon's logistics division and quickly rose up the chain there, proving he has an intimate knowledge of the business. Due to his work directly overseeing Amazon's supply chain and delivery systems, we believe Dave is a great addition.
+
+* Tom Bianculli, CTO at Zebra Technologies
+     We selected Tom Bianculli due to his current position at Zebra, which specifically deals with emerging technologies. He began work with Zebra in 1994 as part of the data capture solutions business inside Zebra. His knowledge of existing technology at Zebra helps greatly, as Zebra devices are often used in logistics operations, warehouses, etc. Tapping into what he knows is coming around the corner technologically will also be a great asset. Due to his long career with technology at Zebra, we believe Tom is a great choice.
